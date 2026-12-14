@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ProjectOpt xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_optx.xsd">
+  <SchemaVersion>2.0</SchemaVersion>
+  <Header>### uVision Project, (C) Keil Software</Header>
+  <Target>
+    <TargetName>STM32F407VG</TargetName>
+    <ToolsetNumber>0x4</ToolsetNumber>
+    <ToolsetName>ARM-ADS</ToolsetName>
+    <DllOption>
+      <SimDllName>SARMCM3.DLL</SimDllName>
+      <SimDllArguments>-REMAP -MPU</SimDllArguments>
+      <TargetDllName>SARMCM3.DLL</TargetDllName>
+      <TargetDllArguments>-MPU</TargetDllArguments>
+    </DllOption>
+    <DllOptionCurrent>0</DllOptionCurrent>
+    <DebugOption>
+      <uSim>0</uSim>
+      <uTrg>1</uTrg>
+      <sRunDeb>0</sRunDeb>
+      <sDll></sDll>
+      <tDll>STLink\ST-LINKIII-KEIL_SWO.dll</tDll>
+      <sInst />
+      <tInst />
+    </DebugOption>
+    <MultiBoot>0</MultiBoot>
+    <CurrentTarget>0</CurrentTarget>
+  </Target>
+</ProjectOpt>

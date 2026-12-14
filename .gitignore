@@ -1,0 +1,14 @@
+; Keil generated output
+*/MDK-ARM/Objects/
+*/MDK-ARM/Listings/
+*/MDK-ARM/DebugConfig/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/DebugConfig/
+*.uvguix.*
+*.bak
+*.sct
+*.log
+; OS files
+.DS_Store
+Thumbs.db
